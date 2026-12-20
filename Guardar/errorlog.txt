@@ -1,0 +1,1919 @@
+Excepción: NoMethodError
+Mensaje: undefined method `nuzlocke' for #<PokeBattle_Trainer:0x13ffb090>
+232:Varias partidas:618:in `pbSetParty'
+232:Varias partidas:382:in `pbStartLoadScreen'
+239:Main:12:in `main'
+239:Main:55:in `mainFunctionDebug'
+239:Main:33:in `mainFunction'
+225:Compiler:72:in `pbCriticalCode'
+239:Main:33:in `mainFunction'
+239:Main:65
+239:Main:64:in `loop'
+239:Main:64
+Excepción: NoMethodError
+Mensaje: undefined method `markings' for #<PokeBattle_Pokemon:0x18ed66d8>
+177:PScreen_Summary:288:in `drawPageOne'
+177:PScreen_Summary:122:in `pbStartScene'
+177:PScreen_Summary:1302:in `pbStartScreen'
+238:Menu:651:in `partyCommands'
+238:Menu:641:in `loop'
+238:Menu:641:in `partyCommands'
+238:Menu:445:in `assLoop'
+238:Menu:362:in `loop'
+238:Menu:362:in `assLoop'
+238:Menu:358:in `initialize'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: ArgumentError
+Message: 210:PSystem_Utilities:148:in `pbLearnMove': wrong number of arguments (1 for 2)
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+210:PSystem_Utilities:148:in `pbCreatePokemon'
+(eval):1:in `pbExecuteScript'
+050:Interpreter:1612:in `eval'
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: ArgumentError
+Message: 211:PSystem_MiscUtilities:903:in `rand': wrong number of arguments (1 for 0)
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+211:PSystem_MiscUtilities:903:in `sample'
+162:PokeBattle_Pokemon:669:in `pbGenerateTeratype'
+162:PokeBattle_Pokemon:1026:in `__mf_initialize'
+163:Pokemon_MultipleForms:159:in `initializeEvolutionMoves'
+234:Evolucion y EvoMoves:1058:in `initialize'
+210:PSystem_Utilities:136:in `new'
+210:PSystem_Utilities:136:in `pbCreatePokemon'
+210:PSystem_Utilities:133:in `each'
+210:PSystem_Utilities:133:in `pbCreatePokemon'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: NoMethodError
+Message: undefined method `sample' for [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18]:Array
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+162:PokeBattle_Pokemon:1026:in `__mf_initialize'
+163:Pokemon_MultipleForms:159:in `initializeEvolutionMoves'
+234:Evolucion y EvoMoves:1058:in `initialize'
+210:PSystem_Utilities:136:in `new'
+210:PSystem_Utilities:136:in `pbCreatePokemon'
+210:PSystem_Utilities:133:in `each'
+210:PSystem_Utilities:133:in `pbCreatePokemon'
+(eval):1:in `pbExecuteScript'
+050:Interpreter:1612:in `eval'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: ArgumentError
+Message: 211:PSystem_MiscUtilities:903:in `rand': wrong number of arguments (1 for 0)
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+211:PSystem_MiscUtilities:903:in `sample'
+162:PokeBattle_Pokemon:669:in `pbGenerateTeratype'
+162:PokeBattle_Pokemon:1026:in `__mf_initialize'
+163:Pokemon_MultipleForms:159:in `initializeEvolutionMoves'
+234:Evolucion y EvoMoves:1058:in `initialize'
+210:PSystem_Utilities:136:in `new'
+210:PSystem_Utilities:136:in `pbCreatePokemon'
+210:PSystem_Utilities:133:in `each'
+210:PSystem_Utilities:133:in `pbCreatePokemon'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: ArgumentError
+Message: 210:PSystem_Utilities:148:in `pbLearnMove': wrong number of arguments (1 for 2)
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+210:PSystem_Utilities:148:in `pbCreatePokemon'
+(eval):1:in `pbExecuteScript'
+050:Interpreter:1612:in `eval'
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: ArgumentError
+Message: 210:PSystem_Utilities:149:in `pbLearnMove': wrong number of arguments (1 for 2)
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+210:PSystem_Utilities:149:in `pbCreatePokemon'
+(eval):1:in `pbExecuteScript'
+050:Interpreter:1612:in `eval'
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 9, map 3 (Casa de Rojo):
+Exception: ArgumentError
+Message: 210:PSystem_Utilities:149:in `pbLearnMove': wrong number of arguments (1 for 2)
+***Full script:
+Kernel.pbCreatePokemon
+
+050:Interpreter:248:in `pbExecuteScript'
+210:PSystem_Utilities:149:in `pbCreatePokemon'
+(eval):1:in `pbExecuteScript'
+050:Interpreter:1612:in `eval'
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: ArgumentError
+Mensaje: wrong number of arguments (1 for 2)
+210:PSystem_Utilities:149:in `pbLearnMove'
+210:PSystem_Utilities:149:in `pbCreatePokemon'
+221:Debug:520:in `pbDebugMenu'
+221:Debug:298:in `loop'
+221:Debug:298:in `pbDebugMenu'
+221:Debug:981:in `main'
+246:Main:55:in `mainFunctionDebug'
+246:Main:33:in `mainFunction'
+225:Compiler:72:in `pbCriticalCode'
+246:Main:33:in `mainFunction'
+Excepción: RuntimeError
+Mensaje: Script error within event 6, map 2 (Pueblo Empanada):
+Exception: NameError
+Message: undefined local variable or method `pbAllowSpeedup' for #<PokeBattle_Battle:0x17ca7680>
+***Full script:
+pbTrainerBattle(PBTrainers::YOUNGSTER,"Test",_I("Eres fuerte, podrías entrar en el bosque."),false,0,false,0)
+050:Interpreter:248:in `pbExecuteScript'
+128:PField_Battles:243:in `pbTrainerBattle'
+125:PField_Field:479:in `pbSceneStandby'
+128:PField_Battles:242:in `pbTrainerBattle'
+237:Transiciones combates:1568:in `pbBattleAnimation'
+128:PField_Battles:241:in `pbTrainerBattle'
+(eval):1:in `pbExecuteScript'
+050:Interpreter:799:in `eval'
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:799:in `command_111'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:799:in `command_111'
+050:Interpreter:325:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: NameError
+Mensaje: undefined local variable or method `pbAllowSpeedup' for #<PokeBattle_Battle:0x18a1b020>
+102:PokeBattle_Battle:3024:in `pbStartBattle'
+128:PField_Battles:37:in `pbWildBattle_ebs'
+125:PField_Field:479:in `pbSceneStandby'
+128:PField_Battles:36:in `pbWildBattle_ebs'
+237:Transiciones combates:1568:in `pbBattleAnimation'
+128:PField_Battles:35:in `pbWildBattle_ebs'
+237:Transiciones combates:1597:in `pbWildBattle'
+221:Debug:766:in `pbDebugMenu'
+221:Debug:298:in `loop'
+221:Debug:298:in `pbDebugMenu'
+Excepción: RuntimeError
+Mensaje: Script error within event 6, map 2 (Pueblo Empanada):
+Exception: NameError
+Message: 097:PokeBattle_Battler:1884:in `pbAbilitiesOnSwitchIn': La especie Pokemon 'TERAPAGOS' no es válida. Agregue
+la especie al archivo PBS/pokemon.txt.
+Consulta más información en la wiki.
+***Full script:
+pbTrainerBattle(PBTrainers::YOUNGSTER,"Test",_I("Test"),false,0,false,0)
+050:Interpreter:248:in `pbExecuteScript'
+102:PokeBattle_Battle:2746:in `pbOnActiveAll'
+102:PokeBattle_Battle:2745:in `each'
+102:PokeBattle_Battle:2745:in `pbOnActiveAll'
+102:PokeBattle_Battle:3256:in `pbStartBattleCore'
+102:PokeBattle_Battle:3031:in `pbStartBattle'
+128:PField_Battles:243:in `pbTrainerBattle'
+125:PField_Field:479:in `pbSceneStandby'
+128:PField_Battles:242:in `pbTrainerBattle'
+237:Transiciones combates:1568:in `pbBattleAnimation'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:799:in `command_111'
+050:Interpreter:325:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: NameError
+Mensaje: uninitialized constant PBMoves::TERABLAST
+111:PokeBattle_SceneCommands:535:in `getMoveType'
+111:PokeBattle_SceneCommands:448:in `refresh'
+111:PokeBattle_SceneCommands:442:in `each'
+111:PokeBattle_SceneCommands:442:in `refresh'
+111:PokeBattle_SceneCommands:372:in `refresh'
+111:PokeBattle_SceneCommands:341:in `battler='
+111:PokeBattle_SceneCommands:621:in `pbFightMenu'
+102:PokeBattle_Battle:3355:in `pbCommandPhase'
+102:PokeBattle_Battle:3349:in `loop'
+102:PokeBattle_Battle:3349:in `pbCommandPhase'
+Excepción: NameError
+Mensaje: uninitialized constant PBMoves::TERABLAST
+111:PokeBattle_SceneCommands:535:in `getMoveType'
+111:PokeBattle_SceneCommands:448:in `refresh'
+111:PokeBattle_SceneCommands:442:in `each'
+111:PokeBattle_SceneCommands:442:in `refresh'
+111:PokeBattle_SceneCommands:372:in `refresh'
+111:PokeBattle_SceneCommands:341:in `battler='
+111:PokeBattle_SceneCommands:621:in `pbFightMenu'
+102:PokeBattle_Battle:3355:in `pbCommandPhase'
+102:PokeBattle_Battle:3349:in `loop'
+102:PokeBattle_Battle:3349:in `pbCommandPhase'
+Excepción: NameError
+Mensaje: uninitialized constant PBMoves::TERABLAST
+111:PokeBattle_SceneCommands:535:in `getMoveType'
+111:PokeBattle_SceneCommands:448:in `refresh'
+111:PokeBattle_SceneCommands:442:in `each'
+111:PokeBattle_SceneCommands:442:in `refresh'
+111:PokeBattle_SceneCommands:372:in `refresh'
+111:PokeBattle_SceneCommands:341:in `battler='
+111:PokeBattle_SceneCommands:621:in `pbFightMenu'
+102:PokeBattle_Battle:3355:in `pbCommandPhase'
+102:PokeBattle_Battle:3349:in `loop'
+102:PokeBattle_Battle:3349:in `pbCommandPhase'
+Excepción: NoMethodError
+Mensaje: undefined method `effects' for nil:NilClass
+101:PokeBattle_MoveEffects:4840:in `pbEffect'
+097:PokeBattle_Battler:4853:in `pbUseMove'
+054:PBDebug:4:in `logonerr'
+097:PokeBattle_Battler:4852:in `pbUseMove'
+097:PokeBattle_Battler:5122:in `pbProcessTurn'
+054:PBDebug:4:in `logonerr'
+097:PokeBattle_Battler:5121:in `pbProcessTurn'
+102:PokeBattle_Battle:3659:in `pbAttackPhase'
+102:PokeBattle_Battle:3656:in `each'
+102:PokeBattle_Battle:3656:in `pbAttackPhase'
+Excepción: NoMethodError
+Mensaje: undefined method `effects' for nil:NilClass
+101:PokeBattle_MoveEffects:4840:in `pbEffect'
+097:PokeBattle_Battler:4853:in `pbUseMove'
+054:PBDebug:4:in `logonerr'
+097:PokeBattle_Battler:4852:in `pbUseMove'
+097:PokeBattle_Battler:5122:in `pbProcessTurn'
+054:PBDebug:4:in `logonerr'
+097:PokeBattle_Battler:5121:in `pbProcessTurn'
+102:PokeBattle_Battle:3659:in `pbAttackPhase'
+102:PokeBattle_Battle:3656:in `each'
+102:PokeBattle_Battle:3656:in `pbAttackPhase'
+Excepción: NoMethodError
+Mensaje: undefined method `index' for nil:NilClass
+101:PokeBattle_MoveEffects:4912:in `pbEffect'
+097:PokeBattle_Battler:4853:in `pbUseMove'
+054:PBDebug:4:in `logonerr'
+097:PokeBattle_Battler:4852:in `pbUseMove'
+097:PokeBattle_Battler:5122:in `pbProcessTurn'
+054:PBDebug:4:in `logonerr'
+097:PokeBattle_Battler:5121:in `pbProcessTurn'
+102:PokeBattle_Battle:3659:in `pbAttackPhase'
+102:PokeBattle_Battle:3656:in `each'
+102:PokeBattle_Battle:3656:in `pbAttackPhase'
+Excepción: NameError
+Mensaje: uninitialized constant AssPauseMenu::Pokemon_Achievements_Scene
+254:Menu:1918:in `pbLogros'
+254:Menu:410:in `assLoop'
+254:Menu:336:in `loop'
+254:Menu:336:in `assLoop'
+254:Menu:332:in `initialize'
+254:Menu:25:in `new'
+254:Menu:25:in `call_menu'
+071:Scene_Map:195:in `updateold'
+232:Reloj interno:161:in `update'
+071:Scene_Map:68:in `main'
+Excepción: NoMethodError
+Mensaje: undefined method `markings' for #<PokeBattle_Pokemon:0x17fb1f10>
+177:PScreen_Summary:288:in `drawPageOne'
+177:PScreen_Summary:122:in `pbStartScene'
+177:PScreen_Summary:1302:in `pbStartScreen'
+254:Menu:625:in `partyCommands'
+254:Menu:615:in `loop'
+254:Menu:615:in `partyCommands'
+254:Menu:419:in `assLoop'
+254:Menu:336:in `loop'
+254:Menu:336:in `assLoop'
+254:Menu:332:in `initialize'
+Excepción: NoMethodError
+Mensaje: undefined method `setBitmap' for nil:NilClass
+177:PScreen_Summary:748:in `drawSelectedMove'
+177:PScreen_Summary:158:in `pbStartForgetScene'
+177:PScreen_Summary:1284:in `pbStartForgetScreen'
+153:PItem_Items:611:in `pbForgetMove'
+064:SpriteWindow:1245:in `pbFadeOutIn'
+153:PItem_Items:608:in `pbForgetMove'
+153:PItem_Items:586:in `pbLearnMove'
+153:PItem_Items:581:in `loop'
+153:PItem_Items:581:in `pbLearnMove'
+195:PScreen_PokemonDebug:139:in `pbPokemonDebug'
+Excepción: NoMethodError
+Mensaje: undefined method `name' for nil:NilClass
+125:PField_Field:1493
+051:Event:68:in `call'
+051:Event:68:in `trigger'
+051:Event:63:in `each'
+051:Event:63:in `trigger'
+030:MapFactory:198:in `setMapChanging'
+030:MapFactory:175:in `setup'
+233:Varias partidas:465:in `pbStartLoadScreen'
+233:Varias partidas:437:in `open'
+233:Varias partidas:437:in `pbStartLoadScreen'
+Excepción: RuntimeError
+Mensaje: Script error within event 3, map 1 (Intro):
+Exception: NameError
+Message: (eval):1:in `pbExecuteScript': uninitialized constant Interpreter::Modo
+***Full script:
+Modo.new
+
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:1612:in `eval'
+050:Interpreter:248:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+
+050:Interpreter:281:in `pbExecuteScript'
+050:Interpreter:1612:in `command_355'
+050:Interpreter:499:in `execute_command'
+050:Interpreter:198:in `update'
+050:Interpreter:111:in `loop'
+050:Interpreter:111:in `update'
+071:Scene_Map:103:in `updateold'
+071:Scene_Map:101:in `loop'
+071:Scene_Map:101:in `updateold'
+232:Reloj interno:161:in `update'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+242:Transiciones combates:2547:in `vsSequenceElite'
+242:Transiciones combates:1513:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+242:Transiciones combates:1597:in `pbWildBattle'
+224:Debug:766:in `pbDebugMenu'
+224:Debug:298:in `loop'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+242:Transiciones combates:2547:in `vsSequenceElite'
+242:Transiciones combates:1513:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+242:Transiciones combates:1597:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+242:Transiciones combates:2547:in `vsSequenceElite'
+242:Transiciones combates:1513:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+242:Transiciones combates:1597:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+243:Algo del EBS:1347:in `vsSequenceElite'
+243:Algo del EBS:176:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+243:Algo del EBS:260:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+243:Algo del EBS:1347:in `vsSequenceElite'
+243:Algo del EBS:176:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+243:Algo del EBS:260:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+242:Transiciones combates:2547:in `vsSequenceElite'
+242:Transiciones combates:1513:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+242:Transiciones combates:1597:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+242:Transiciones combates:2547:in `vsSequenceElite'
+242:Transiciones combates:1513:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+242:Transiciones combates:1597:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+066:SpriteWindow:1169:in `text_size'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+242:Transiciones combates:2547:in `vsSequenceElite'
+242:Transiciones combates:1513:in `pbBattleAnimation'
+131:PField_Battles:35:in `pbWildBattle_ebs'
+242:Transiciones combates:1597:in `pbWildBattle'
+128:PField_Field:1254:in `pbBattleOnStepTaken'
+128:PField_Field:1278:in `pbOnStepTaken'
+Excepción: NameError
+Mensaje: undefined local variable or method `naturename' for #<PokemonSummaryScene:0x16177b48>
+180:PScreen_Summary:369:in `drawPageTwo'
+180:PScreen_Summary:1233:in `pbScene'
+180:PScreen_Summary:1140:in `loop'
+180:PScreen_Summary:1140:in `pbScene'
+180:PScreen_Summary:1256:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+273:Menu:419:in `assLoop'
+273:Menu:336:in `loop'
+Excepción: NameError
+Mensaje: undefined local variable or method `abilityname' for #<PokemonSummaryScene:0x15bd7fb0>
+180:PScreen_Summary:395:in `drawPageTwo'
+180:PScreen_Summary:1185:in `pbScene'
+180:PScreen_Summary:1092:in `loop'
+180:PScreen_Summary:1092:in `pbScene'
+180:PScreen_Summary:1208:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+273:Menu:419:in `assLoop'
+273:Menu:336:in `loop'
+Excepción: NoMethodError
+Mensaje: undefined method `newColor' for Color:Class
+180:PScreen_Summary:373:in `drawPageTwo'
+180:PScreen_Summary:1199:in `pbScene'
+180:PScreen_Summary:1106:in `loop'
+180:PScreen_Summary:1106:in `pbScene'
+180:PScreen_Summary:1222:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+273:Menu:419:in `assLoop'
+273:Menu:336:in `loop'
+Excepción: NoMethodError
+Mensaje: undefined method `newColor' for Color:Class
+180:PScreen_Summary:373:in `drawPageTwo'
+180:PScreen_Summary:1199:in `pbScene'
+180:PScreen_Summary:1106:in `loop'
+180:PScreen_Summary:1106:in `pbScene'
+180:PScreen_Summary:1222:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+273:Menu:419:in `assLoop'
+273:Menu:336:in `loop'
+Excepción: NameError
+Mensaje: undefined local variable or method `movedata' for #<PokemonSummaryScene:0x15d5f348>
+180:PScreen_Summary:456:in `drawPageThree'
+180:PScreen_Summary:1161:in `pbScene'
+180:PScreen_Summary:1066:in `loop'
+180:PScreen_Summary:1066:in `pbScene'
+180:PScreen_Summary:1182:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+273:Menu:419:in `assLoop'
+273:Menu:336:in `loop'
+Excepción: NoMethodError
+Mensaje: undefined method `category' for #<PBMove:0x15a4eaa0 @ppup=0, @id=311, @pp=35>
+180:PScreen_Summary:482:in `drawPageThree'
+180:PScreen_Summary:477:in `each'
+180:PScreen_Summary:477:in `drawPageThree'
+180:PScreen_Summary:1159:in `pbScene'
+180:PScreen_Summary:1064:in `loop'
+180:PScreen_Summary:1064:in `pbScene'
+180:PScreen_Summary:1180:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+Excepción: NameError
+Mensaje: undefined local variable or method `i' for #<PokemonSummaryScene:0x1602ef28>
+180:PScreen_Summary:454:in `drawPageThree'
+180:PScreen_Summary:1159:in `pbScene'
+180:PScreen_Summary:1064:in `loop'
+180:PScreen_Summary:1064:in `pbScene'
+180:PScreen_Summary:1180:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+273:Menu:419:in `assLoop'
+273:Menu:336:in `loop'
+Excepción: NoMethodError
+Mensaje: undefined method `category' for #<PBMove:0x15f38e20 @ppup=0, @id=311, @pp=35>
+180:PScreen_Summary:481:in `drawPageThree'
+180:PScreen_Summary:476:in `each'
+180:PScreen_Summary:476:in `drawPageThree'
+180:PScreen_Summary:1158:in `pbScene'
+180:PScreen_Summary:1063:in `loop'
+180:PScreen_Summary:1063:in `pbScene'
+180:PScreen_Summary:1179:in `pbStartScreen'
+273:Menu:625:in `partyCommands'
+273:Menu:615:in `loop'
+273:Menu:615:in `partyCommands'
+Excepción: NoMethodError
+Mensaje: undefined method `setBitmap' for nil:NilClass
+180:PScreen_Summary:669:in `drawSelectedMove'
+180:PScreen_Summary:158:in `pbStartForgetScene'
+180:PScreen_Summary:1205:in `pbStartForgetScreen'
+156:PItem_Items:611:in `pbForgetMove'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+156:PItem_Items:608:in `pbForgetMove'
+156:PItem_Items:586:in `pbLearnMove'
+156:PItem_Items:581:in `loop'
+156:PItem_Items:581:in `pbLearnMove'
+198:PScreen_PokemonDebug:139:in `pbPokemonDebug'
+Excepción: NoMethodError
+Mensaje: undefined method `setBitmap' for nil:NilClass
+180:PScreen_Summary:645:in `drawSelectedMove'
+180:PScreen_Summary:158:in `pbStartForgetScene'
+180:PScreen_Summary:1176:in `pbStartForgetScreen'
+156:PItem_Items:611:in `pbForgetMove'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+156:PItem_Items:608:in `pbForgetMove'
+156:PItem_Items:586:in `pbLearnMove'
+156:PItem_Items:581:in `loop'
+156:PItem_Items:581:in `pbLearnMove'
+198:PScreen_PokemonDebug:139:in `pbPokemonDebug'
+Excepción: NoMethodError
+Mensaje: undefined method `stop=' for #<PokemonSpeciesIconSprite:0x167edbf8>
+274:Radar:182:in `addPokemonSprites'
+274:Radar:173:in `each'
+274:Radar:173:in `addPokemonSprites'
+274:Radar:113:in `startScene'
+274:Radar:32
+066:SpriteWindow:1245:in `pbFadeOutIn'
+274:Radar:32
+053:Event:198:in `call'
+053:Event:198:in `trigger'
+156:PItem_Items:261:in `triggerUseInField'
+Excepción: NoMethodError
+Mensaje: undefined method `stop=' for #<PokemonSpeciesIconSprite:0x162cfcd8>
+274:Radar:182:in `addPokemonSprites'
+274:Radar:173:in `each'
+274:Radar:173:in `addPokemonSprites'
+274:Radar:113:in `startScene'
+274:Radar:32
+066:SpriteWindow:1245:in `pbFadeOutIn'
+274:Radar:32
+053:Event:198:in `call'
+053:Event:198:in `trigger'
+156:PItem_Items:261:in `triggerUseInField'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191:PRUEBA:1920:in `initialize'
+191:PRUEBA:2014:in `new'
+191:PRUEBA:2014:in `pbStartBox'
+191:PRUEBA:676:in `pbStartScreen'
+191:PRUEBA:3031:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191:PRUEBA:3028:in `follow_pbPokeCenterPC'
+276:Follow:751:in `pbPokeCenterPC'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191:PRUEBA:1920:in `initialize'
+191:PRUEBA:2014:in `new'
+191:PRUEBA:2014:in `pbStartBox'
+191:PRUEBA:676:in `pbStartScreen'
+191:PRUEBA:3031:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191:PRUEBA:3028:in `follow_pbPokeCenterPC'
+276:Follow:751:in `pbPokeCenterPC'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191:PRUEBA:1953:in `refresh'
+191:PRUEBA:1868:in `x='
+191:PRUEBA:1933:in `initialize'
+191:PRUEBA:2014:in `new'
+191:PRUEBA:2014:in `pbStartBox'
+191:PRUEBA:676:in `pbStartScreen'
+191:PRUEBA:3031:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191:PRUEBA:3028:in `follow_pbPokeCenterPC'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `markings' for #<PokeBattle_Pokemon:0x15acc7a0>
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+190:PScreen_Storage:1361:in `pbSelectPartyInternal'
+190:PScreen_Storage:1342:in `pbSelectBox'
+190:PScreen_Storage:1333:in `loop'
+190:PScreen_Storage:1333:in `pbSelectBox'
+190:PScreen_Storage:1923:in `pbStartScreen'
+190:PScreen_Storage:1922:in `loop'
+190:PScreen_Storage:1922:in `pbStartScreen'
+190:PScreen_Storage:2694:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+235:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `markings' for #<PokeBattle_Pokemon:0x15c07e18>
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+190:PScreen_Storage:1361:in `pbSelectPartyInternal'
+190:PScreen_Storage:1342:in `pbSelectBox'
+190:PScreen_Storage:1333:in `loop'
+190:PScreen_Storage:1333:in `pbSelectBox'
+190:PScreen_Storage:1925:in `pbStartScreen'
+190:PScreen_Storage:1924:in `loop'
+190:PScreen_Storage:1924:in `pbStartScreen'
+190:PScreen_Storage:2696:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+235:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191::1920:in `initialize'
+191::2014:in `new'
+191::2014:in `pbStartBox'
+191::676:in `pbStartScreen'
+191::3031:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191::3028:in `follow_pbPokeCenterPC'
+276:Follow:751:in `pbPokeCenterPC'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191:PScreen_Storage:1920:in `initialize'
+191:PScreen_Storage:2014:in `new'
+191:PScreen_Storage:2014:in `pbStartBox'
+191:PScreen_Storage:676:in `pbStartScreen'
+191:PScreen_Storage:3031:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191:PScreen_Storage:3028:in `follow_pbPokeCenterPC'
+276:Follow:751:in `pbPokeCenterPC'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191:PScreen_Storage:1920:in `initialize'
+191:PScreen_Storage:2014:in `new'
+191:PScreen_Storage:2014:in `pbStartBox'
+191:PScreen_Storage:676:in `pbStartScreen'
+191:PScreen_Storage:3031:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191:PScreen_Storage:3028:in `follow_pbPokeCenterPC'
+276:Follow:751:in `pbPokeCenterPC'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 12, map 3 (Pueblo Baliza):
+Exception: NoMethodError
+Message: undefined method `length' for 0:Fixnum
+***Full script:
+pbPokeCenterPC
+
+052:Interpreter:248:in `pbExecuteScript'
+191:PScreen_Storage:1920:in `initialize'
+191:PScreen_Storage:2014:in `new'
+191:PScreen_Storage:2014:in `pbStartBox'
+191:PScreen_Storage:594:in `pbStartScreen'
+191:PScreen_Storage:3054:in `follow_pbPokeCenterPC'
+066:SpriteWindow:1245:in `pbFadeOutIn'
+191:PScreen_Storage:3051:in `follow_pbPokeCenterPC'
+276:Follow:751:in `pbPokeCenterPC'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:1612:in `command_355'
+052:Interpreter:499:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `assOwned=' for #<PokeBattle_Trainer:0x16643b20>
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:3335:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+133:PField_Battles:380:in `pbTrainerBattle'
+245:Transiciones combates:1569:in `pbBattleAnimation'
+133:PField_Battles:379:in `pbTrainerBattle'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NameError
+Message: 116:PokeBattle_SceneCommands:197:in `refresh': uninitialized constant PokeBattle_SceneConstants::CMD_BUTTON_TEXT
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+116:PokeBattle_SceneCommands:191:in `each'
+116:PokeBattle_SceneCommands:191:in `refresh'
+116:PokeBattle_SceneCommands:151:in `initialize'
+116:PokeBattle_SceneCommands:34:in `new'
+116:PokeBattle_SceneCommands:34:in `initialize'
+113:PokeBattle_Scene*:1925:in `new'
+113:PokeBattle_Scene*:1925:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3335:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NameError
+Message: 116:PokeBattle_SceneCommands:197:in `refresh': uninitialized constant PokeBattle_SceneConstants::CMD_BUTTON_TEXT
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+116:PokeBattle_SceneCommands:191:in `each'
+116:PokeBattle_SceneCommands:191:in `refresh'
+116:PokeBattle_SceneCommands:151:in `initialize'
+116:PokeBattle_SceneCommands:34:in `new'
+116:PokeBattle_SceneCommands:34:in `initialize'
+113:PokeBattle_Scene*:1925:in `new'
+113:PokeBattle_Scene*:1925:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3335:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NameError
+Message: 113:PokeBattle_Scene*:1981:in `pbStartBattle_lHP': uninitialized constant PokeBattle_Scene::DarkPokemonAura
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+133:PField_Battles:380:in `pbTrainerBattle'
+245:Transiciones combates:1569:in `pbBattleAnimation'
+133:PField_Battles:379:in `pbTrainerBattle'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NameError
+Message: 113:PokeBattle_Scene*:2012:in `pbStartBattle_lHP': uninitialized constant PokeBattle_Scene::Window_AdvancedTextPokemonBattle
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+133:PField_Battles:380:in `pbTrainerBattle'
+245:Transiciones combates:1569:in `pbBattleAnimation'
+133:PField_Battles:379:in `pbTrainerBattle'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `createBox' for #<Window_AdvancedTextPokemon:0x166f35f0>
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+133:PField_Battles:380:in `pbTrainerBattle'
+245:Transiciones combates:1569:in `pbBattleAnimation'
+133:PField_Battles:379:in `pbTrainerBattle'
+(eval):1:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `ox=' for nil:NilClass
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:2110:in `each'
+113:PokeBattle_Scene*:2110:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:2100:in `times'
+113:PokeBattle_Scene*:2100:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: Errno::ENOENT
+Message: Archivo 066:SpriteWindow:3569:in `initialize': No such file or directory - Graphics/Pictures/battleMessage_left no encontrado.
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+066:SpriteWindow:3569:in `new'
+066:SpriteWindow:3569:in `createBox'
+113:PokeBattle_Scene*:2016:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+133:PField_Battles:380:in `pbTrainerBattle'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `ox=' for nil:NilClass
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:2110:in `each'
+113:PokeBattle_Scene*:2110:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:2100:in `times'
+113:PokeBattle_Scene*:2100:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `ox=' for nil:NilClass
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:2110:in `each'
+113:PokeBattle_Scene*:2110:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:2100:in `times'
+113:PokeBattle_Scene*:2100:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `ox=' for nil:NilClass
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:2110:in `each'
+113:PokeBattle_Scene*:2110:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:2100:in `times'
+113:PokeBattle_Scene*:2100:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3483:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `ox=' for nil:NilClass
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+113:PokeBattle_Scene*:2110:in `each'
+113:PokeBattle_Scene*:2110:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:2100:in `times'
+113:PokeBattle_Scene*:2100:in `pbStartBattle_lHP'
+113:PokeBattle_Scene*:3474:in `pbStartBattle'
+105:PokeBattle_Battle:3177:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+133:PField_Battles:381:in `pbTrainerBattle'
+130:PField_Field:479:in `pbSceneStandby'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: Errno::ENOENT
+Message: Archivo 114:PokeBattle_SceneDatabox:280:in `initialize': No such file or directory - Graphics/Pictures/hpbars no encontrado.
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+114:PokeBattle_SceneDatabox:280:in `new'
+114:PokeBattle_SceneDatabox:280:in `refresh'
+112:PokeBattle_Scene:284:in `pbRefresh'
+112:PokeBattle_Scene:282:in `each'
+112:PokeBattle_Scene:282:in `pbRefresh'
+112:PokeBattle_Scene:157:in `pbDisplayMessage'
+105:PokeBattle_Battle:3022:in `pbDisplayBrief'
+105:PokeBattle_Battle:3180:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 2, map 11 (Ruta 01):
+Exception: NoMethodError
+Message: undefined method `pokemon' for nil:NilClass
+***Full script:
+pbTrainerBattle(PBTrainers::EYOUNGSTER,"Chema",_I("¡Me quedé sin Pokémon!"),false,0,false,0)
+052:Interpreter:248:in `pbExecuteScript'
+112:PokeBattle_Scene:270:in `pbFrameUpdate'
+112:PokeBattle_Scene:268:in `each'
+112:PokeBattle_Scene:268:in `pbFrameUpdate'
+112:PokeBattle_Scene:941:in `pbTrainerSendOut'
+112:PokeBattle_Scene:930:in `loop'
+112:PokeBattle_Scene:930:in `pbTrainerSendOut'
+105:PokeBattle_Battle:1671:in `pbSendOut'
+105:PokeBattle_Battle:3181:in `pbStartBattleCore'
+105:PokeBattle_Battle:3056:in `pbStartBattle'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 066:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(:YOUNGSTER,"Test2",0,_I("Rip."),:YOUNGSTER,"Test3",0,_I("Rip."))
+052:Interpreter:248:in `pbExecuteScript'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+245:Transiciones combates:2548:in `vsSequenceElite'
+245:Transiciones combates:1514:in `pbBattleAnimation'
+132:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+052:Interpreter:799:in `eval'
+052:Interpreter:248:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 066:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(:YOUNGSTER,"Test2",0,_I("Rip."),:YOUNGSTER,"Test3",0,_I("Rip."))
+052:Interpreter:248:in `pbExecuteScript'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+245:Transiciones combates:2548:in `vsSequenceElite'
+245:Transiciones combates:1514:in `pbBattleAnimation'
+132:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+052:Interpreter:799:in `eval'
+052:Interpreter:248:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 066:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(:YOUNGSTER,"Test2",0,_I("Rip."),:YOUNGSTER,"Test3",0,_I("Rip."))
+052:Interpreter:248:in `pbExecuteScript'
+066:SpriteWindow:1169:in `pbDrawTextPositions'
+066:SpriteWindow:1168:in `each'
+066:SpriteWindow:1168:in `pbDrawTextPositions'
+245:Transiciones combates:2548:in `vsSequenceElite'
+245:Transiciones combates:1514:in `pbBattleAnimation'
+132:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+052:Interpreter:799:in `eval'
+052:Interpreter:248:in `pbExecuteScript'
+
+052:Interpreter:281:in `pbExecuteScript'
+052:Interpreter:799:in `command_111'
+052:Interpreter:325:in `execute_command'
+052:Interpreter:198:in `update'
+052:Interpreter:111:in `loop'
+052:Interpreter:111:in `update'
+074:Scene_Map:103:in `updateold'
+074:Scene_Map:101:in `loop'
+074:Scene_Map:101:in `updateold'
+238:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 065:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(PBTrainers::YOUNGSTER,"Test2",0,_I("Rip."),PBTrainers::YOUNGSTER,"Test3",0,_I("Rip."),true)
+051:Interpreter:248:in `pbExecuteScript'
+065:SpriteWindow:1169:in `pbDrawTextPositions'
+065:SpriteWindow:1168:in `each'
+065:SpriteWindow:1168:in `pbDrawTextPositions'
+244:Transiciones combates:2548:in `vsSequenceElite'
+244:Transiciones combates:1514:in `pbBattleAnimation'
+131:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+051:Interpreter:799:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: ArgumentError
+Message: (eval):1:in `pbDoubleTrainerBattle': wrong number of arguments (7 for 8)
+***Full script:
+pbDoubleTrainerBattle(PBTrainers::YOUNGSTER,"Test2",_I("Rip."),PBTrainers::YOUNGSTER,"Test3",_I("Rip."),true)
+051:Interpreter:248:in `pbExecuteScript'
+(eval):1:in `pbExecuteScript'
+051:Interpreter:799:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 065:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(PBTrainers::YOUNGSTER,"Test2",0,"Rip.",PBTrainers::YOUNGSTER,"Test3",0,"Rip.",true)
+051:Interpreter:248:in `pbExecuteScript'
+065:SpriteWindow:1169:in `pbDrawTextPositions'
+065:SpriteWindow:1168:in `each'
+065:SpriteWindow:1168:in `pbDrawTextPositions'
+244:Transiciones combates:2548:in `vsSequenceElite'
+244:Transiciones combates:1514:in `pbBattleAnimation'
+131:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+051:Interpreter:799:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 065:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(PBTrainers::YOUNGSTER,"Test2",0,"Rip.",PBTrainers::YOUNGSTER,"Test3",0,"Rip.",true)
+051:Interpreter:248:in `pbExecuteScript'
+065:SpriteWindow:1169:in `pbDrawTextPositions'
+065:SpriteWindow:1168:in `each'
+065:SpriteWindow:1168:in `pbDrawTextPositions'
+244:Transiciones combates:2548:in `vsSequenceElite'
+244:Transiciones combates:1514:in `pbBattleAnimation'
+131:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+051:Interpreter:799:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 1, map 139 (Zona de Testeo):
+Exception: TypeError
+Message: 065:SpriteWindow:1169:in `text_size': Argument 0: Expected string
+***Full script:
+pbDoubleTrainerBattle(PBTrainers::YOUNGSTER,"Test2",0,_I("Rip."),PBTrainers::YOUNGSTER,"Test3",0,_I("Rip."),false)
+051:Interpreter:248:in `pbExecuteScript'
+065:SpriteWindow:1169:in `pbDrawTextPositions'
+065:SpriteWindow:1168:in `each'
+065:SpriteWindow:1168:in `pbDrawTextPositions'
+244:Transiciones combates:2548:in `vsSequenceElite'
+244:Transiciones combates:1514:in `pbBattleAnimation'
+131:PField_Battles:483:in `pbDoubleTrainerBattle'
+(eval):1:in `pbExecuteScript'
+051:Interpreter:799:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+237:Reloj interno:161:in `follow_update'
+Excepción: Errno::ENOENT
+Mensaje: Archivo No such file or directory - Data/Map194.rxdata no encontrado.
+211:PSystem_System:12:in `load_data'
+211:PSystem_System:12:in `pbLoadRxData'
+073:Scene_Map:240:in `autofade'
+073:Scene_Map:265:in `follow_transfer'
+276:Follow:1292:in `transfer_player'
+073:Scene_Map:110:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+276:Follow:1138:in `update'
+Excepción: TypeError
+Mensaje: Argument 0: Expected string
+065:SpriteWindow:1169:in `text_size'
+065:SpriteWindow:1169:in `pbDrawTextPositions'
+065:SpriteWindow:1168:in `each'
+065:SpriteWindow:1168:in `pbDrawTextPositions'
+243:Transiciones combates:2548:in `vsSequenceElite'
+243:Transiciones combates:1514:in `pbBattleAnimation'
+130:PField_Battles:114:in `pbDoubleWildBattle_ebs'
+243:Transiciones combates:1612:in `pbDoubleWildBattle'
+127:PField_Field:1252:in `pbBattleOnStepTaken'
+127:PField_Field:1278:in `pbOnStepTaken'
+Excepción: NoMethodError
+Mensaje: undefined method `refresh' for #<PokemonIconSprite:0x13d79738>
+110:PokeBattle_Scene:290:in `pbRefresh'
+110:PokeBattle_Scene:285:in `each'
+110:PokeBattle_Scene:285:in `pbRefresh'
+110:PokeBattle_Scene:189:in `pbDisplayPausedMessage'
+104:PokeBattle_Battle:3018:in `pbDisplayPaused'
+104:PokeBattle_Battle:3096:in `pbStartBattleCore'
+104:PokeBattle_Battle:3056:in `pbStartBattle'
+130:PField_Battles:38:in `pbWildBattle_ebs'
+127:PField_Field:479:in `pbSceneStandby'
+130:PField_Battles:37:in `pbWildBattle_ebs'
+Excepción: NoMethodError
+Mensaje: undefined method `refresh' for #<PokemonIconSprite:0x13d24c58>
+110:PokeBattle_Scene:292:in `pbRefresh'
+110:PokeBattle_Scene:290:in `each'
+110:PokeBattle_Scene:290:in `pbRefresh'
+110:PokeBattle_Scene:189:in `pbDisplayPausedMessage'
+104:PokeBattle_Battle:3018:in `pbDisplayPaused'
+104:PokeBattle_Battle:3096:in `pbStartBattleCore'
+104:PokeBattle_Battle:3056:in `pbStartBattle'
+130:PField_Battles:38:in `pbWildBattle_ebs'
+127:PField_Field:479:in `pbSceneStandby'
+130:PField_Battles:37:in `pbWildBattle_ebs'
+Excepción: NoMethodError
+Mensaje: undefined method `setPokemonBitmap' for #<PokemonIconSprite:0x13d74c50>
+171:Pokemon_Sprites:276:in `refresh'
+110:PokeBattle_Scene:292:in `pbRefresh'
+110:PokeBattle_Scene:290:in `each'
+110:PokeBattle_Scene:290:in `pbRefresh'
+110:PokeBattle_Scene:189:in `pbDisplayPausedMessage'
+104:PokeBattle_Battle:3018:in `pbDisplayPaused'
+104:PokeBattle_Battle:3096:in `pbStartBattleCore'
+104:PokeBattle_Battle:3056:in `pbStartBattle'
+130:PField_Battles:38:in `pbWildBattle_ebs'
+127:PField_Field:479:in `pbSceneStandby'
+Excepción: NameError
+Mensaje: undefined local variable or method `pokemon' for #<PokeBattle_Battle:0x13b60e70>
+104:PokeBattle_Battle:1996:in `pbEnemyUseItem'
+104:PokeBattle_Battle:3639:in `pbAttackPhase'
+104:PokeBattle_Battle:3635:in `each'
+104:PokeBattle_Battle:3635:in `pbAttackPhase'
+104:PokeBattle_Battle:3298:in `pbStartBattleCore'
+055:PBDebug:4:in `logonerr'
+104:PokeBattle_Battle:3297:in `pbStartBattleCore'
+104:PokeBattle_Battle:3283:in `loop'
+104:PokeBattle_Battle:3283:in `pbStartBattleCore'
+104:PokeBattle_Battle:3056:in `pbStartBattle'
+Excepción: NameError
+Mensaje: undefined local variable or method `pokemon' for #<PokeBattle_Battle:0x13e06438>
+104:PokeBattle_Battle:2002:in `pbEnemyUseItem'
+104:PokeBattle_Battle:3639:in `pbAttackPhase'
+104:PokeBattle_Battle:3635:in `each'
+104:PokeBattle_Battle:3635:in `pbAttackPhase'
+104:PokeBattle_Battle:3298:in `pbStartBattleCore'
+055:PBDebug:4:in `logonerr'
+104:PokeBattle_Battle:3297:in `pbStartBattleCore'
+104:PokeBattle_Battle:3283:in `loop'
+104:PokeBattle_Battle:3283:in `pbStartBattleCore'
+104:PokeBattle_Battle:3056:in `pbStartBattle'
+Excepción: NameError
+Mensaje: undefined local variable or method `healing_items' for #<PokeBattle_Battle:0x13e28c08>
+104:PokeBattle_Battle:2009:in `pbEnemyUseItem'
+104:PokeBattle_Battle:3639:in `pbAttackPhase'
+104:PokeBattle_Battle:3635:in `each'
+104:PokeBattle_Battle:3635:in `pbAttackPhase'
+104:PokeBattle_Battle:3298:in `pbStartBattleCore'
+055:PBDebug:4:in `logonerr'
+104:PokeBattle_Battle:3297:in `pbStartBattleCore'
+104:PokeBattle_Battle:3283:in `loop'
+104:PokeBattle_Battle:3283:in `pbStartBattleCore'
+104:PokeBattle_Battle:3056:in `pbStartBattle'
+Excepción: RuntimeError
+Mensaje: Script error within event 29, map 37 (Ciudad Eslora):
+Exception: RuntimeError
+Message: 063:BitmapCache:400:in `load_bitmap': Failed to load the bitmap located at: Graphics/Pictures/Evolution
+***Full script:
+pbDoubleTrainerBattle(PBTrainers::TEACHER,"Sitra",0,_I("¡Echaba de menos esta sensación!"),PBTrainers::PITULIO,"Pitulio",0,_I("Ehm, no me estaba esforzando..."),true)
+051:Interpreter:248:in `pbExecuteScript'
+240:Evolucion y EvoMoves:29:in `initialize'
+240:Evolucion y EvoMoves:423:in `new'
+240:Evolucion y EvoMoves:423:in `setBitmap'
+240:Evolucion y EvoMoves:521:in `pbStartScreen'
+127:PField_Field:903:in `pbEvolutionCheck'
+127:PField_Field:895:in `each'
+127:PField_Field:895:in `pbEvolutionCheck'
+127:PField_Field:1029
+052:Event:68:in `call'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:799:in `command_111'
+051:Interpreter:325:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 43, map 48 (Puerto Amarra):
+Exception: NoMethodError
+Message: undefined method `pbRegistraHistoria' for #<Interpreter:0x13d3fb98>
+***Full script:
+pbRegistraHistoria(12)
+
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: RuntimeError
+Mensaje: Script error within event 51, map 68 (Ruta 03):
+Exception: NoMethodError
+Message: undefined method `pbRegistraHistoria' for #<Interpreter:0x142f1658>
+***Full script:
+pbRegistraHistoria(13)
+
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: Errno::ENOENT
+Mensaje: Archivo No such file or directory - Data/Map209.rxdata no encontrado.
+211:PSystem_System:12:in `load_data'
+211:PSystem_System:12:in `pbLoadRxData'
+073:Scene_Map:240:in `autofade'
+073:Scene_Map:265:in `follow_transfer'
+276:Follow:1292:in `transfer_player'
+073:Scene_Map:110:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+276:Follow:1138:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 59, map 95 (Ruta 04):
+Exception: NoMethodError
+Message: undefined method `lastDay' for #<PokemonGlobalMetadata:0x13bbc6e8>
+***Full script:
+now=pbGetTimeNow.day
+if !$PokemonGlobal.lastDay || now!= $PokemonGlobal.lastDay
+  $game_switches[800] = true
+  $game_variables[150] = rand(18)
+  $PokemonGlobal.lastDay = pbGetTimeNow.day
+end
+
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+028:Game_Event:256:in `update'
+023:Game_Map:453:in `update'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+028:Game_Event:256:in `update'
+023:Game_Map:453:in `update'
+023:Game_Map:450:in `each'
+023:Game_Map:450:in `update'
+Excepción: RuntimeError
+Mensaje: Script error within event 59, map 95 (Ruta 04):
+Exception: NoMethodError
+Message: undefined method `lastDay' for #<PokemonGlobalMetadata:0x13ca0a18>
+***Full script:
+now=pbGetTimeNow.day
+if !$PokemonGlobal.lastDay || now!= $PokemonGlobal.lastDay
+  $game_switches[800] = true
+  $game_variables[150] = rand(18)
+  $PokemonGlobal.lastDay = pbGetTimeNow.day
+end
+
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+028:Game_Event:256:in `update'
+023:Game_Map:453:in `update'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+028:Game_Event:256:in `update'
+023:Game_Map:453:in `update'
+023:Game_Map:450:in `each'
+023:Game_Map:450:in `update'
+Excepción: TypeError
+Mensaje: nil can't be coerced into Fixnum
+155:PItem_Items:395:in `+'
+155:PItem_Items:395:in `pbItemRestoreHP'
+155:PItem_Items:407:in `pbHPItem'
+156:PItem_ItemEffects:397
+052:Event:198:in `call'
+052:Event:198:in `trigger'
+155:PItem_Items:277:in `follow_triggerUseOnPokemon'
+276:Follow:1489:in `triggerUseOnPokemon'
+155:PItem_Items:720:in `pbUseItem'
+155:PItem_Items:712:in `loop'
+Excepción: TypeError
+Mensaje: nil can't be coerced into Fixnum
+155:PItem_Items:395:in `+'
+155:PItem_Items:395:in `pbItemRestoreHP'
+155:PItem_Items:407:in `pbHPItem'
+156:PItem_ItemEffects:397
+052:Event:198:in `call'
+052:Event:198:in `trigger'
+155:PItem_Items:277:in `follow_triggerUseOnPokemon'
+276:Follow:1489:in `triggerUseOnPokemon'
+155:PItem_Items:720:in `pbUseItem'
+155:PItem_Items:712:in `loop'
+Excepción: TypeError
+Mensaje: can't dup NilClass
+274:Menu:227:in `dup'
+274:Menu:227:in `initialize'
+274:Menu:25:in `new'
+274:Menu:25:in `call_menu'
+073:Scene_Map:195:in `updateold'
+236:Reloj interno:161:in `follow_update'
+276:Follow:1138:in `update'
+073:Scene_Map:68:in `main'
+073:Scene_Map:65:in `loop'
+073:Scene_Map:65:in `main'
+Excepción: RuntimeError
+Mensaje: Script error within event 4, map 54 (Ciudad Amarra):
+Exception: NameError
+Message: undefined local variable or method `endDarkCircle' for #<Interpreter:0x13d25858>
+***Full script:
+endDarkCircle
+
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+073:Scene_Map:103:in `updateold'
+073:Scene_Map:101:in `loop'
+073:Scene_Map:101:in `updateold'
+236:Reloj interno:161:in `follow_update'
+Excepción: NameError
+Mensaje: undefined local variable or method `attacker' for #<PokeBattle_Battler:0x13e40890>
+100:PokeBattle_BattlerEffects:608:in `pbFreeze'
+103:PokeBattle_MoveEffects:498:in `pbAdditionalEffect'
+099:PokeBattle_Battler:4365:in `pbProcessMoveAgainstTarget'
+099:PokeBattle_Battler:4206:in `each'
+099:PokeBattle_Battler:4206:in `pbProcessMoveAgainstTarget'
+099:PokeBattle_Battler:4897:in `pbUseMove'
+099:PokeBattle_Battler:4877:in `loop'
+099:PokeBattle_Battler:4877:in `pbUseMove'
+099:PokeBattle_Battler:5122:in `pbProcessTurn'
+055:PBDebug:4:in `logonerr'
+Excepción: NoMethodError
+Mensaje: undefined method `name' for nil:NilClass
+127:PField_Field:1513
+052:Event:68:in `call'
+052:Event:68:in `trigger'
+052:Event:63:in `each'
+052:Event:63:in `trigger'
+031:MapFactory:198:in `setMapChanging'
+031:MapFactory:175:in `setup'
+073:Scene_Map:268:in `follow_transfer'
+277:Follow:1292:in `transfer_player'
+073:Scene_Map:110:in `updateold'
+Excepción: RuntimeError
+Mensaje: Script error within event 3, map 132 (Bosque Vigor):
+Exception: NoMethodError
+Message: undefined method `jess_fogs' for #<Interpreter:0x13e93870>
+***Full script:
+jess_fogs(0,"fogtest2",120,50,0,2,1,1,false)
+
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `eval'
+051:Interpreter:248:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+028:Game_Event:256:in `update'
+023:Game_Map:453:in `update'
+
+051:Interpreter:281:in `pbExecuteScript'
+051:Interpreter:1612:in `command_355'
+051:Interpreter:499:in `execute_command'
+051:Interpreter:198:in `update'
+051:Interpreter:111:in `loop'
+051:Interpreter:111:in `update'
+028:Game_Event:256:in `update'
+023:Game_Map:453:in `update'
+023:Game_Map:450:in `each'
+023:Game_Map:450:in `update'
+Excepción: TypeError
+Mensaje: can't dup NilClass
+276:Menu:227:in `dup'
+276:Menu:227:in `initialize'
+276:Menu:25:in `new'
+276:Menu:25:in `call_menu'
+073:Scene_Map:195:in `updateold'
+237:Reloj interno:161:in `follow_update'
+278:Follow:1138:in `update'
+073:Scene_Map:68:in `main'
+073:Scene_Map:65:in `loop'
+073:Scene_Map:65:in `main'

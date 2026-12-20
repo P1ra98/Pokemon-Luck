@@ -1,0 +1,803 @@
+﻿[000]
+TrainerBattleBGM=pl_VsTrainers
+Home=23,3,5,2
+SurfBGM=Surf
+TrainerVictoryME=Victory - Trainer
+WildBattleBGM=pl_VsSalvajes
+WildVictoryME=Victory - Wild Pokemon
+PlayerA=TRAINER_NEON,trchar000,boy_bike,boy_surf_offset,boy_run,boy_dive_offset,boy_fish_offset,boy_fishsurf_offset
+BicycleBGM=Bike
+[001]
+# Intro
+[002]
+# Pueblo Baliza
+BattleBack=CityB
+MapPosition=0,3,17
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[003]
+# Pueblo Baliza
+BattleBack=IndoorB
+MapPosition=0,3,17
+ShowArea=true
+[004]
+# Pueblo Baliza
+BattleBack=IndoorA
+MapPosition=0,3,17
+ShowArea=true
+[005]
+# Pueblo Baliza
+BattleBack=IndoorA
+MapPosition=0,3,17
+ShowArea=true
+[006]
+# Pueblo Baliza
+BattleBack=IndoorC
+MapPosition=0,3,17
+ShowArea=true
+[007]
+# Pueblo Baliza
+BattleBack=IndoorC
+MapPosition=0,3,17
+ShowArea=true
+[008]
+# Pueblo Baliza
+BattleBack=CityB
+MapPosition=0,3,17
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=false
+[009]
+# Gruta Baliza
+BattleBack=IndoorA
+MapPosition=0,3,17
+Bicycle=true
+ShowArea=true
+[010]
+# Gruta Baliza
+BattleBack=IndoorA
+MapPosition=0,3,17
+Bicycle=true
+ShowArea=true
+[011]
+# Ruta 01
+BattleBack=FieldA
+MapPosition=0,3,16
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[012]
+# Ruta 02
+BattleBack=FieldA
+MapPosition=0,2,16
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[013]
+# Túnel Hundido
+BattleBack=Hideout
+MapPosition=0,2,16
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[017]
+# Bosque Eón
+BattleBack=Forest
+MapPosition=0,2,15
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[018]
+# Bosque Eón
+BattleBack=Forest
+MapPosition=0,2,15
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[019]
+# Ciudad Eslora
+BattleBack=CityA
+MapPosition=0,3,15
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[020]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[021]
+# Ciudad Eslora
+BattleBack=IndoorA
+MapPosition=0,3,15
+ShowArea=true
+[022]
+# Ciudad Eslora
+BattleBack=IndoorA
+MapPosition=0,3,15
+ShowArea=true
+[023]
+# Ciudad Eslora
+BattleBack=IndoorA
+MapPosition=0,3,15
+ShowArea=true
+[024]
+# Ciudad Eslora
+BattleBack=IndoorA
+MapPosition=0,3,15
+ShowArea=false
+[025]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[026]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[027]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[028]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[029]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[030]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[031]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[032]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[033]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[034]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[035]
+# Ciudad Eslora
+BattleBack=IndoorB
+MapPosition=0,3,15
+ShowArea=true
+[036]
+# Ciudad Eslora
+BattleBack=IndoorA
+MapPosition=0,3,15
+ShowArea=true
+[037]
+# Ciudad Eslora
+BattleBack=CityA
+MapPosition=0,3,15
+Outdoor=true
+[038]
+# Ciudad Eslora
+BattleBack=CityA
+MapPosition=0,3,15
+Outdoor=true
+SnapEdges=true
+[040]
+# Puerto Eslora
+BattleBack=Beach
+MapPosition=0,4,15
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[041]
+# Puerto Eslora
+BattleBack=IndoorA
+MapPosition=0,4,15
+ShowArea=true
+[042]
+# Puerto Eslora
+BattleBack=IndoorA
+MapPosition=0,4,15
+ShowArea=true
+[043]
+# Puerto Eslora
+BattleBack=IndoorA
+MapPosition=0,4,15
+ShowArea=true
+[044]
+# Mar Astral
+SnapEdges=true
+[045]
+# Cala Norte
+BattleBack=Beach
+MapPosition=0,4,14
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[046]
+# Isla Lucero
+BattleBack=Beach
+MapPosition=0,4,14
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[047]
+# Ruinas Lucero
+BattleBack=CaveB
+MapPosition=0,4,14
+Bicycle=true
+ShowArea=true
+[048]
+# Puerto Amarra
+BattleBack=CityA
+MapPosition=0,8,14
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[049]
+# Puerto Amarra
+BattleBack=IndoorA
+MapPosition=0,8,14
+ShowArea=true
+[050]
+# Puerto Amarra
+MapPosition=0,8,14
+SnapEdges=true
+[051]
+# Ciudad Amarra
+BattleBack=CityA
+MapSize=1,11
+MapPosition=0,8,12
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[052]
+# Ciudad Amarra
+BattleBack=IndoorB
+MapPosition=0,8,13
+ShowArea=true
+[053]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[054]
+# Ciudad Amarra
+BattleBack=CaveB
+MapPosition=0,8,12
+ShowArea=true
+[055]
+# Ciudad Amarra
+BattleBack=CaveB
+MapPosition=0,8,12
+ShowArea=true
+[056]
+# Ciudad Amarra
+MapPosition=0,8,12
+[057]
+# Ciudad Amarra
+BattleBack=IndoorB
+MapPosition=0,8,13
+ShowArea=true
+[058]
+# Ciudad Amarra
+BattleBack=IndoorB
+MapPosition=0,8,13
+ShowArea=true
+[059]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,12
+ShowArea=true
+[060]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[061]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[062]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[063]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[064]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[065]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[066]
+# Ciudad Amarra
+BattleBack=IndoorA
+MapPosition=0,8,13
+ShowArea=true
+[067]
+# Ciudad Amarra
+BattleBack=IndoorC
+MapPosition=0,8,12
+ShowArea=true
+[068]
+# Ruta 03
+BattleBack=FieldB
+MapPosition=0,8,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[069]
+# Ruta 03
+BattleBack=FieldB
+MapPosition=0,7,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[070]
+# Ruta 03
+BattleBack=FieldA
+MapPosition=0,7,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[071]
+# Ruta 03
+BattleBack=IndoorB
+MapPosition=0,7,11
+ShowArea=true
+[072]
+# Cueva Silicia
+BattleBack=CaveB
+MapPosition=0,9,11
+Bicycle=true
+ShowArea=true
+[073]
+# Cueva Silicia
+BattleBack=CaveB
+MapPosition=0,9,11
+Bicycle=true
+ShowArea=true
+[074]
+# Cueva Silicia
+BattleBack=CaveB
+MapPosition=0,9,11
+Bicycle=true
+ShowArea=true
+[075]
+# Cueva Silicia
+BattleBack=CaveB
+MapPosition=0,9,11
+Bicycle=true
+ShowArea=true
+[076]
+# Cueva Silicia
+BattleBack=CaveB
+MapPosition=0,9,11
+Bicycle=true
+ShowArea=true
+[077]
+# Cueva Silicia
+BattleBack=CaveB
+MapPosition=0,9,11
+[078]
+# Galería Oculta
+BattleBack=CaveB
+MapPosition=0,9,10
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[079]
+# Galería Oculta
+MapPosition=0,9,10
+SnapEdges=true
+[080]
+# Costa Sombría
+BattleBack=Forest
+MapPosition=0,9,9
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[081]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[082]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[083]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[084]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[085]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[086]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[087]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[088]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[089]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[090]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[091]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[092]
+# Costa Sombría
+BattleBack=IndoorB
+MapPosition=0,9,9
+ShowArea=true
+[093]
+# Costa Sombría
+BattleBack=CaveB
+MapPosition=0,9,9
+Bicycle=true
+ShowArea=true
+[094]
+# Prado Gardenia
+BattleBack=FieldA
+MapPosition=0,10,13
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[095]
+# Ruta 04
+BattleBack=FieldB
+MapSize=2,1110
+MapPosition=0,10,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[096]
+# Ruta 04
+BattleBack=FieldA
+MapPosition=0,10,12
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[097]
+# Ruta 15
+BattleBack=Beach
+MapSize=1,1
+MapPosition=0,6,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[098]
+# Ruta 15
+BattleBack=IndoorB
+MapPosition=0,6,11
+ShowArea=true
+[099]
+# Ruta 16
+BattleBack=beach
+MapSize=1,1
+MapPosition=0,10,14
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[100]
+# Ruta 16
+BattleBack=IndoorB
+MapPosition=0,10,14
+ShowArea=true
+[101]
+# Ruta 16
+MapPosition=0,10,14
+Outdoor=true
+SnapEdges=true
+[102]
+# Ruta 05
+BattleBack=Desert
+MapPosition=0,12,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[103]
+# Cueva Arenas
+BattleBack=CaveB
+MapPosition=0,12,11
+Bicycle=true
+ShowArea=true
+[104]
+# Cueva Arenas
+BattleBack=CaveB
+MapPosition=0,12,11
+Bicycle=true
+ShowArea=true
+[105]
+# Cueva Arenas
+BattleBack=CaveB
+MapPosition=0,12,11
+Bicycle=true
+ShowArea=true
+[106]
+# Cueva Arenas
+BattleBack=CaveB
+MapPosition=0,12,11
+Bicycle=true
+ShowArea=true
+[107]
+# Ruinas Arena
+BattleBack=CaveB
+MapPosition=0,12,11
+Bicycle=true
+ShowArea=true
+[108]
+# Cueva Arenas
+BattleBack=CaveB
+MapPosition=0,12,11
+Bicycle=true
+ShowArea=true
+[109]
+# Pueblo Rezón
+BattleBack=Desert
+MapPosition=0,13,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[110]
+# Pueblo Rezón
+BattleBack=IndoorB
+MapPosition=0,13,11
+ShowArea=true
+[111]
+# Pueblo Rezón
+BattleBack=IndoorC
+MapPosition=0,13,11
+ShowArea=true
+[112]
+# Pueblo Rezón
+BattleBack=IndoorC
+MapPosition=0,13,11
+ShowArea=true
+[113]
+# Pueblo Rezón
+BattleBack=IndoorC
+MapPosition=0,13,11
+ShowArea=true
+[114]
+# Pueblo Rezón
+BattleBack=IndoorC
+MapPosition=0,13,11
+ShowArea=true
+[115]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[116]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[117]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[118]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[119]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[120]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[121]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[122]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[123]
+# Pueblo Rezón
+BattleBack=IndoorA
+MapPosition=0,13,11
+ShowArea=true
+[124]
+# Pueblo Rezón
+BattleBack=IndoorB
+MapPosition=0,13,11
+ShowArea=true
+[125]
+# Pueblo Rezón
+BattleBack=IndoorB
+MapPosition=0,13,11
+ShowArea=true
+[126]
+# Pueblo Rezón
+BattleBack=IndoorB
+MapPosition=0,13,11
+ShowArea=true
+[127]
+# Pueblo Rezón
+BattleBack=IndoorB
+MapPosition=0,13,11
+ShowArea=true
+[128]
+# Sima Arenas
+BattleBack=CaveB
+MapPosition=0,13,11
+Bicycle=true
+ShowArea=true
+[129]
+# Ruta 06
+BattleBack=FieldB
+MapPosition=0,13,10
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[130]
+# Ruta 06
+BattleBack=FieldA
+MapPosition=0,13,10
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[131]
+# Ruta 21
+BattleBack=Desert
+MapPosition=0,14,11
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[132]
+# Bosque Vigor
+BattleBack=Forest
+MapPosition=0,13,9
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[133]
+# Bosque Vigor
+BattleBack=Forest
+MapPosition=0,14,9
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[134]
+# Bosque Vigor
+BattleBack=Forest
+MapPosition=0,14,8
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[135]
+# Bosque Vigor
+BattleBack=Forest
+MapPosition=0,12,9
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[136]
+# Bosque Vigor
+BattleBack=Forest
+MapPosition=0,12,8
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[137]
+# Bosque Vigor
+BattleBack=IndoorB
+MapPosition=0,12,7
+ShowArea=true
+[138]
+# Bosque Vigor
+BattleBack=Forest
+MapPosition=0,13,8
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[139]
+# Zona de Testeo
+BattleBack=FieldA
+MapPosition=0,2,14
+Outdoor=true
+Bicycle=true
+SnapEdges=true
+ShowArea=true
+[140]
+# Costa Sombría
+MapPosition=0,9,9
+Outdoor=false
+ShowArea=false

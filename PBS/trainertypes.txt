@@ -1,0 +1,227 @@
+﻿# See the documentation on the wiki to learn how to edit this file.
+0,TRAINER_NEON,Entrenador,60,,,,Male,,
+1,POKEMONTRAINER_Leaf,Entrenadora,60,,,,Female,,
+### Marvin ###
+3,RIVAL1,Entrenador,60,pl_VsRivales,,plBully,Male,255,
+### Harper ###
+4,RIVAL2,Entrenador,60,pl_VsRivales,,plBully,Male,255,
+5,YOUNGSTER,Joven,16,,,plYoungster,Male,255,
+6,LASS,Chica,16,,,plLass,Female,255,
+7,MINIBOY,Preescolar,8,,,plYoungster,Male,255,
+8,MINIGIRL,Preescolar,8,,,plLass,Female,255,
+9,SCHOOLBOY,Escolar,16,,,plYoungster,Male,255,
+10,SCHOOLGIRL,Escolar,16,,,plLass,Female,255,
+11,CAMPER,Campista,24,,,plCamper,Male,255,
+12,PICNICKER,Dominguera,24,,,plCamper,Female,255,
+13,BUGCATCHER_M,Cazabichos,16,,,plBugcatcher,Male,255,
+14,BUGCATCHER_F,Cazabichos,16,,,plBugcatcher,Female,255,
+15,BUGMANIAC,Bichomaníaco,32,,,plBugcatcher,Male,255,
+16,COOLTRAINER_M,Entre. Guay,60,,,plRanger,Male,255,
+17,COOLTRAINER_F,Entre. Guay,60,,,plRanger,Female,255,
+18,VETERAN_M,Veterano,88,,,plVeteran,Male,255,
+19,VETERAN_F,Veterana,88,,,plVeteran,Female,255,
+20,BREEDER_M,Criador,24,,,plPokefan,Male,255,
+21,BREEDER_F,Criadora,24,,,plPokefan,Female,255,
+22,FISHERMAN,Pescador,32,,,plSwimmer,Male,255,
+23,FISHERWOMAN,Pescadora,32,,,plSwimmer,Female,255,
+24,SWIMMER_M,Nadador,24,,,plSwimmer,Male,255,
+25,SWIMMER_F,Nadadora,24,,,plSwimmer,Female,255,
+26,BEACHBOY,Playero,16,,,plBugcatcher,Male,255,
+27,BEACHGIRL,Playera,16,,,plBugcatcher,Female,255,
+28,SAILOR,Marinero,32,,,plSwimmer,Male,255,
+29,HIKER,Montañero,32,,,plHiker,Male,255,
+30,EXPLORER,Explorador,56,,,plHiker,Male,255,
+31,BLACKBELT,Karateka,24,,,plRocker,Male,255,
+32,CRUSHGIRL,Luchadora,24,,,plRocker,Female,255,
+33,GENTLEMAN,Caballero,72,,,plGentleman,Male,255,
+34,DUCHESS,Duquesa,72,,,plGentleman,Female,255,
+35,RICHBOY,Niño Bien,72,,,plGentleman,Male,255,
+36,LADY,Damisela,72,,,plGentleman,Female,255,
+37,POKEMONRANGER_M,Ranger,32,,,plRanger,Male,255,
+38,POKEMONRANGER_F,Ranger,32,,,plRanger,Female,255,
+39,GARDENER,Jardinero,24,,,plAromaLady,Male,255,
+40,AROMALADY,Srta. Aroma,24,,,plAromaLady,Female,255,
+41,RUNNER_M,Corredor,32,,,plRunner,Male,255,
+42,RUNNER_F,Corredora,32,,,plRunner,Female,255,
+43,HUNTER_M,Cazador,60,,,plHiker,Male,255,
+44,HUNTER_F,Cazadora,60,,,plHiker,Female,255,
+45,TRAVELER_M,Mochilero,32,,,plCamper,Male,255,
+46,TRAVELER_F,Mochilera,32,,,plCamper,Female,255,
+47,BIKER_M,Ciclista,32,,,plRunner,Male,255,
+48,BIKER_F,Ciclista,32,,,plRunner,Female,255,
+49,WAITER,Camarero,24,,,plWaiter,Male,255,
+50,WAITRESS,Camarera,24,,,plWaiter,Female,255,
+51,DOCTOR,Enfermero,32,,,plScientist,Male,255,
+52,NURSE,Enfermera,32,,,plScientist,Female,255,
+53,POKEMONLOVER_M,Pokéfan,24,,,plPokefan,Male,255,
+54,POKEMONLOVER_F,Pokéfan,24,,,plPokefan,Female,255,
+55,MINER,Minero,32,,,plMiner,Male,255,
+56,WORKER,Obrero,32,,,plMiner,Male,255,
+57,PAINTER_M,Pintor,56,,,plMonk,Male,255,
+58,DRAWER,Dibujante,56,,,plMonk,Female,255,
+59,CLOWN,Payaso,32,,,plClown,Male,255,
+60,JUGGLER,Malabarista,48,,,plClown,Male,255,
+61,ARTIST,Artista,48,,,plAromaLady,Female,255,
+62,BIRDKEEPER,Ornitólogo,32,,,plBirdman,Male,255,
+63,BIRDKEEPER_F,Ornitóloga,32,,,plBirdman,Female,255,
+64,BURGLAR,Ladrón,88,,,plBully,Male,255,
+65,BULLY,Matón,48,,,plBully,Male,255,
+66,DRIVER,Motero,48,,,plBully,Male,255,
+67,BADGUY,Pandillero,32,,,plBully,Male,255,
+68,BADGIRL,Pandillera,32,,,plBully,Male,255,
+69,SCIENTIST,Científico,56,,,plScientist,Male,255,
+70,RESEARCHER,Científica,56,,,plScientist,Female,255,
+71,CLEANER,Limpiador,16,,,plBusinessman,Male,255,
+72,BUSINESSMAN,Empresario,72,,,plBusinessman,Male,255,
+73,BUSINESSWOMAN,Empresaria,72,,,plBusinessman,Female,255,
+74,REPORTER,Reportera,32,,,plClown,Female,255,
+75,CAMERAMAN,Cámara,32,,,plClown,Male,255,
+76,OLDMAN,Anciano,72,,,plVeteran,Male,255,
+77,OLDWOMAN,Anciana,72,,,plVeteran,Female,255,
+78,ENGINEER,Mecánico,24,,,plRocker,Male,255,
+79,ROCKER,Rockero,32,,,plRocker,Male,255,
+80,SNOWBOARDER,Snowboarder,56,,,plBirdman,Male,255,
+81,SKIER,Esquiadora,56,,,plBirdman,Female,255,
+82,MEDIUM_M,Médium,48,,,plMedium,Male,255,
+83,MEDIUM_F,Médium,48,,,plMedium,Female,255,
+84,WITCH,Bruja,56,,,plMedium,Female,255,
+85,FARMER_M,Granjero,24,,,plBugcatcher,Male,255,
+86,FARMER_F,Granjera,24,,,plBugcatcher,Female,255,
+87,POKEMANIAC,Coleccionista,32,,,plScientist,Male,255,
+88,PARASOLLADY,Dama Parasol,56,,,plAromaLady,Female,255,
+89,POLICEMAN,Policía,48,,,plBirdman,Male,255,
+90,PILOT,Piloto,56,,,plBusinessman,Male,255,
+91,MODEL,Modelo,56,,,plAromaLady,Female,255,
+92,DRAGONTAMER,Domadragón,88,,,plMiner,Male,255,
+93,SURFER,Surfero,56,,,plSwimmer,Male,255,
+94,DIVER_M,Buceador,32,,,plSwimmer,Male,255,
+95,DIVER_F,Buceadora,32,,,plSwimmer,Female,255,
+96,NATIVE_M,Nativo,48,,,plMonk,Male,255,
+97,NATIVE_F,Nativa,48,,,plMonk,Female,255,
+98,MONK,Monje,48,,,plMonk,Male,255,
+99,COOK,Cocinero,48,,,plWaiter,Male,255,
+100,CHEF,Cocinera,48,,,plWaiter,Female,255,
+101,FIREBRAND,Fogonero,24,,,plHiker,Male,255,
+102,BREAKDANCER,Breakdancer,32,,,plRocker,Male,255,
+103,PHOTOGRAPHER,Fotógrafa,48,,,plAromaLady,Female,255,
+104,TWINS,Gemelas,32,,,plLass,Mixed,255,
+105,COUPLE,Enamorados,48,,,plPokefan,Mixed,255,
+106,SWIMMINGDUO,Nadadores,56,,,plSwimmer,Mixed,255,
+107,POKEFANDUP,Pokéfans,56,,,plPokefan,Mixed,255,
+108,FIGHTINGDUO,Luchadores,56,,,plRocker,Mixed,255,
+109,VETERANDUO,Veteranos,100,,,plVeteran,Mixed,255,
+110,COOLDUO,Entre. Guays,88,,,plRanger,Mixed,255,
+111,RAIDER_M,Asaltante,32,pl_VsBandaLiza,,plBully,Male,255,
+112,RAIDER_F,Asaltante,32,pl_VsBandaLiza,,plBully,Female,255,
+### Bonny ###
+113,ADMINB,Asaltante,80,,,,Female,255,
+### Morgan ###
+114,ADMINM,Asaltante,80,,,,Male,255,
+### Stede ###
+115,ADMINS,Asaltante,80,,,,Male,255,
+### Rack ###
+116,LIZABOSS,Asaltante,100,,,,Male,255,
+117,AGENT_M,Agente,80,,,plBully,Male,255,
+118,AGENT_F,Agente,80,,,plBully,Female,255,
+### Malva ###
+119,AGENTM,Agente,100,,,,Female,255,
+### Oromar ###
+120,AGENTO,Agente,100,,,,Male,255,
+### Caolín ###
+121,AGENTC,Agente,100,,,,Male,255,
+122,EXECUTIVE_M,Ejecutivo,100,,,,Male,255,
+123,EXECUTIVE_F,Ejecutiva,100,,,,Female,255,
+### Adulio ###
+124,ASSISTANT,Vicepresidente,150,,,,Male,255,
+### Alba Haz ###
+125,PRESIDENT,Presidenta,200,,,,Female,255,
+### Cameron ###
+126,MINISTER,Ministro,100,,,,Male,255,
+### Koch (final) ###
+127,EVILMAN,Mente Maestra,100,,,,Male,255,
+### Ein ###
+128,DEVELOPER,Científico,100,,,,Male,255,
+### Pecán ###
+129,PROFESSOR,Profesora,60,,,,Female,255,
+### Koch ###
+130,SCHOLAR,Becario,50,,,,Male,255,
+### Sitra ###
+131,TEACHER,Maestra,60,,,,Female,255,
+### Trent ###
+132,SUPERMINER,Minero,60,,,,Male,255,
+### Meira ###
+133,MINERBOSS,Jefa,100,,,,Female,255,
+### Vóltez ###
+134,LEADER1,Líder,100,pl_VsVoltez,Victory - Gym,,Male,255,
+### Helm ###
+135,LEADER2,Líder,100,pl_VsHelm,Victory - Gym,,Male,255,
+### Cleo ###
+136,LEADER3,Líder,100,pl_VsCleo,Victory - Gym,,Male,255,
+### Nela ###
+137,LEADER4,Líder,100,,Victory - Gym,,Female,255,
+### Cobal ###
+138,LEADER5,Líder,100,,Victory - Gym,,Male,255,
+### Lavina ###
+139,LEADER6,Líder,100,,Victory - Gym,,Female,255,
+### Minton ###
+140,LEADER7,Líder,100,,Victory - Gym,,Male,255,
+### Nivara ###
+141,LEADER8,Líder,100,,Victory - Gym,,Female,255,
+#############
+142,GAOTH_M,Clan Gaoth,56,,,,Male,255,
+143,GAOTH_F,Clan Gaoth,56,,,,Female,255,
+### Vinyl ###
+144,GAOTHRAND,Chica,150,pl_VsVinyl,,,Female,255,
+145,GAOTHCLAN,Clan Gaoth,150,pl_VsVinyl,,,Female,255,
+### Cian ###
+146,GAOTHBOSS,Clan Gaoth,200,,,,Male,255,
+### Guilas ###
+147,EXPERT1,Anciano,120,,,,Male,255,
+### Escarla ###
+148,EXPERT2,Clan Teine,120,,,,Female,255,
+### Adel ###
+149,EXPERT3,Vigía,120,,,,Male,255,
+### Wind ###
+150,EXPERT4,Campeón,120,,,,Male,255,
+### Salvi ###
+151,LAKEMAN,Entrenador,32,,,,Male,255,
+### Dana ###
+152,TAVERN,Camarera,48,,,,Female,255,
+### Pitulio ###
+153,PITULIO,Profesor,32,,,,Male,255,
+### Asistente ###
+154,ASSISTANT,Asistente,32,,,,Male,255,
+### Jara ###
+155,COMUNIST,Artista,16,,,,Male,255,
+156,SOLDIER,Militar,32,,,,Male,255,
+157,GHOSTIER,Soldado,32,,,plMedium,Male,255,
+158,TURIST,Turista,48,,,plWaiter,Male,255,
+### Isleños ###
+159,EYOUNGSTER,Joven,16,,,plYoungster,Male,255,
+160,ELASS,Chica,16,,,plLass,Female,255,
+161,ESAILOR,Marinero,32,,,plSwimmer,Male,255,
+162,ESCHOOLBOY,Escolar,16,,,plYoungster,Male,255,
+163,ESCHOOLGIRL,Escolar,16,,,plLass,Female,255,
+164,EBUGCATCHER_M,Cazabichos,16,,,plBugcatcher,Male,255,
+165,EBUGCATCHER_F,Cazabichos,16,,,plBugcatcher,Female,255,
+166,EPICNICKER,Dominguera,24,,,plCamper,Female,255,
+### Mencía ###
+167,PALDEAN1,Estudiante,60,pl_VsMencia,,,Female,255,
+### Noa ###
+168,PALDEAN2,Estudiante,60,pl_VsNoa,,,Female,255,
+### Damián ###
+169,PALDEAN3,Estudiante,60,pl_VsDamian,,,Male,255,
+### Nerina ###
+170,PALDEAN4,Estudiante,60,pl_VsIndigo4,,,Female,255,
+### Denis ###
+171,PALDEAN5,Estudiante,60,pl_VsIndigo4,,,Female,255,
+### Aroa ###
+172,PALDEAN6,Estudiante,60,pl_VsIndigo4,,,Male,255,
+### Levi ###
+173,PALDEAN7,Estudiante,60,pl_VsIndigo4,,,Female,255,
+### Cass & Corin ###
+174,PALDEAN8,Estudiantes,60,,,,Mixed,255,
+#######################
+175,TEACHERS,Profesores,60,,,,Mixed,255,
+### Sanz ###
+176,SSOLDIER,Militar,32,,,,Male,255,

@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "activeMinutes": 39,
+    "custom": {},
+    "firstOpened": "2026-12-16T19:32:48.363Z",
+    "gameRoot": "C:\\Users\\enrik\\OneDrive\\Desktop\\Pokemon Luck\\Pokemon Luck",
+    "lastSaved": "2026-12-20T11:11:05.734Z",
+    "mapEdits": {
+      "3": 7
+    },
+    "mapsCreated": 0,
+    "mapsSaved": 1,
+    "redoCount": 0,
+    "sessionCount": 4,
+    "tilesPlaced": 7,
+    "undoCount": 1,
+    "version": 1
+  },
+  "version": 1
+}
